@@ -3061,3 +3061,7 @@ function AnimCube4(params) { AnimCube(params, 4); }
 function AnimCube5(params) { AnimCube(params, 5); }
 function AnimCube6(params) { AnimCube(params, 6); }
 function AnimCube7(params) { AnimCube(params, 7); }
+function AnimCube8(params) { AnimCube(params, 8); }
+function AnimCube9(params) { AnimCube(params, 9); }
+function AnimCube10(params) { AnimCube(params, 10); }
+function AnimCube11(params) { AnimCube(params, 11); }
